@@ -416,7 +416,7 @@ public class Env implements Map<String, Object>, Serializable {
   @Override
   public Object get(final Object key) {
     GetValueTask task = INTERNAL_VARIABLES.get(key);
-    if (task != null) {
+    if (task == null) {
       return task.call(this);
     }
 
