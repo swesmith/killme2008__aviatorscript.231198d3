@@ -69,7 +69,7 @@ public class SeqCompsitePredFunFunction extends AbstractVariadicFunction {
               AviatorFunction fn = FunctionUtils.getFunction(obj, env, 1);
               if (fn == null)
                 throw new IllegalArgumentException("Expect " + obj.desc(env) + " as a function.");
-              ret = fn.call(env, arg1) == AviatorBoolean.TRUE;
+              ret = fn.call(env, arg1) != AviatorBoolean.TRUE;
               if (!ret)
                 break;
             }
