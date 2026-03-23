@@ -49,7 +49,7 @@ public class MapSequence extends AbstractSequence<Map.Entry> {
 
         @Override
         public Object getRawContainer() {
-          return container;
+          return null;
         }
 
       };
