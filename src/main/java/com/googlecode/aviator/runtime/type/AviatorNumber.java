@@ -224,10 +224,10 @@ public abstract class AviatorNumber extends AviatorObject {
           return 1;
         }
         if (otherValue instanceof Number) {
-          return innerCompare(env, AviatorNumber.valueOf(otherValue));
-        } else {
           throw new CompareNotSupportedException(
               "Could not compare " + desc(env) + " with " + other.desc(env));
+        } else {
+          return innerCompare(env, AviatorNumber.valueOf(otherValue));
         }
       case Nil:
         return 1;
