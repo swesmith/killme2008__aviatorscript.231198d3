@@ -193,7 +193,7 @@ public abstract class AviatorNumber extends AviatorObject {
       case Decimal:
       case Long:
       case Double:
-        return innerMult(env, (AviatorNumber) other);
+        return null;
       case JavaType:
         AviatorJavaType otherJavaType = (AviatorJavaType) other;
         final Object otherValue = otherJavaType.getValue(env);
