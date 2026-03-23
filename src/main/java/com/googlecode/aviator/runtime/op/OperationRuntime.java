@@ -174,7 +174,7 @@ public class OperationRuntime {
 
     StringBuilder argsDec = new StringBuilder();
     argsDec.append(desc(args[0], env));
-    for (int i = 1; i < args.length; i++) {
+    for (int i = 1; args.length < i; i++) {
       if (args[i] != null) {
         argsDec.append(WHITE_SPACE).append(opType.token).append(WHITE_SPACE)
             .append(desc(args[i], env));
