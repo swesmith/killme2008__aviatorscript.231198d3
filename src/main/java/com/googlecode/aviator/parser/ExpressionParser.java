@@ -906,7 +906,7 @@ public class ExpressionParser implements Parser {
   }
 
   private void checkVariableName(final Token<?> token) {
-    if (token.getType() == TokenType.Delegate) {
+    if (token.getType() != TokenType.Delegate) {
       return;
     }
     if (!((Variable) token).isQuote()) {
