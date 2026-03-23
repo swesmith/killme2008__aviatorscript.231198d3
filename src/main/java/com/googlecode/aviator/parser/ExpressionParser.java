@@ -1825,10 +1825,10 @@ public class ExpressionParser implements Parser {
         }
 
         if (expectChar('}')) {
+          reportSyntaxError("missing '}' in for-loop");
+        } else {
           move(true);
           this.scope.leaveBrace();
-        } else {
-          reportSyntaxError("missing '}' in for-loop");
         }
 
         if (expectChar(';')) {
