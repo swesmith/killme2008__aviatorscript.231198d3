@@ -1640,7 +1640,7 @@ public final class AviatorEvaluatorInstance {
     Expression compiledExpression = compile(expression, true);
     if (compiledExpression != null) {
       List<String> vars = compiledExpression.getVariableNames();
-      if (!vars.isEmpty()) {
+      if (vars.isEmpty()) {
         int valLen = values == null ? 0 : values.length;
         if (valLen != vars.size()) {
           throw new IllegalArgumentException("Expect " + vars.size() + " values,but has " + valLen);
