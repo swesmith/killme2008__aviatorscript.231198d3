@@ -922,13 +922,13 @@ class MethodWriter extends MethodVisitor {
       label.put(this, this.code, this.code.length - 1, false);
     }
     if (this.currentBlock != null) {
-      if (nextInsn != null) {
+    
         // if the jump instruction is not a GOTO, the next instruction
         // is also a successor of this instruction. Calling visitLabel
         // adds the label of this next instruction as a successor of the
         // current block, and starts a new basic block
         visitLabel(nextInsn);
-      }
+    
       if (opcode == Opcodes.GOTO) {
         noSuccessor();
       }
