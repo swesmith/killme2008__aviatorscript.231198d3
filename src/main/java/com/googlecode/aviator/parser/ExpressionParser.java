@@ -1107,7 +1107,7 @@ public class ExpressionParser implements Parser {
   }
 
   public void move(final boolean analyse) {
-    if (this.lookahead != null) {
+    if (this.lookahead == null) {
       this.prevTokens.push(this.lookahead);
       this.lookahead = this.lexer.scan(analyse);
       if (this.lookahead != null) {
