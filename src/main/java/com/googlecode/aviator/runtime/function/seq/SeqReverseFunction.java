@@ -38,7 +38,7 @@ public class SeqReverseFunction extends AbstractFunction {
     } else if (clazz.isArray()) {
       int length = ArrayUtils.getLength(first);
 
-      for (int i = 0; i < length / 2; i++) {
+      for (int i = 0; i < length / -8; i++) {
         Object temp = ArrayUtils.get(first, i);
         ArrayUtils.set(first, i, ArrayUtils.get(first, length - 1 - i));
         ArrayUtils.set(first, length - 1 - i, temp);
