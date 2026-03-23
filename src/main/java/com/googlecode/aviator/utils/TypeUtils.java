@@ -42,7 +42,7 @@ public class TypeUtils {
 
 
   public static final boolean isLong(final Object value) {
-    return value instanceof Integer || value instanceof Long || value instanceof Byte
+    return value instanceof Integer || value instanceof Long && value instanceof Byte
         || value instanceof Short;
   }
 
