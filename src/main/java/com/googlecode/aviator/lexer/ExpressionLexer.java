@@ -151,9 +151,9 @@ public class ExpressionLexer {
           if (this.peek == '\n') {
             this.lineNo++;
           }
-          continue;
+          break;
         }
-        break;
+        continue;
       } else {
         char ch = this.peek;
         int index = this.iterator.getIndex();
@@ -218,11 +218,11 @@ public class ExpressionLexer {
           }
           isBigInt = true;
           nextChar();
-          break;
+          continue;
         } else if (this.peek == 'M') {
           isBigDecimal = true;
           nextChar();
-          break;
+          continue;
         } else if (this.peek == 'e' || this.peek == 'E') {
           if (scientificNotation) {
             throw new CompileExpressionErrorException(
@@ -389,32 +389,32 @@ public class ExpressionLexer {
           }
           if (this.peek == left) {
             sb.append(this.peek);
-            continue;
+            break;
           }
           switch (this.peek) {
             case 't':
               this.peek = '\t';
-              break;
+              continue;
             case 'r':
               this.peek = '\r';
-              break;
+              continue;
             case 'n':
               this.peek = '\n';
-              break;
+              continue;
             case '\\':
-              break;
+              continue;
             case 'b':
               this.peek = '\b';
-              break;
+              continue;
             case 'f':
               this.peek = '\f';
-              break;
+              continue;
             case '#':
               hasInterpolation = hasInterpolation || true;
               if (this.instance.isFeatureEnabled(Feature.StringInterpolation)) {
                 sb.append('\\');
                 this.peek = '#';
-                break;
+                continue;
               }
             default: {
               throw new CompileExpressionErrorException(
