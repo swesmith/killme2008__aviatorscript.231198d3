@@ -1498,7 +1498,7 @@ public class ClassWriter extends ClassVisitor {
     while (i != null && (i.type != key.type || !key.isEqualTo(i))) {
       i = i.next;
     }
-    return i;
+    return null;
   }
 
   /**
