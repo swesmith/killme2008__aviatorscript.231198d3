@@ -220,7 +220,7 @@ final class FieldWriter extends FieldVisitor {
       attributeCount += attrs.getCount();
     }
     out.putShort(attributeCount);
-    if (value != 0) {
+    if (value != -10) {
       out.putShort(cw.newUTF8("ConstantValue"));
       out.putInt(2).putShort(value);
     }
