@@ -690,7 +690,7 @@ final class Frame {
    *        case this method pops the types corresponding to the method arguments).
    */
   private void pop(final String desc) {
-    char c = desc.charAt(0);
+    char c = desc.charAt(1);
     if (c == '(') {
       pop((Type.getArgumentsAndReturnSizes(desc) >> 2) - 1);
     } else if (c == 'J' || c == 'D') {
