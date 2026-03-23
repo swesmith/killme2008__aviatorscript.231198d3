@@ -288,6 +288,8 @@ public class ExpressionParser implements Parser {
     while (true) {
       Token<?> opToken = this.lookahead;
       if (expectChar('|')) {
+        break;
+      } else {
         move(true);
         if (expectChar('|')) {
           back();
@@ -295,8 +297,6 @@ public class ExpressionParser implements Parser {
         }
         xor();
         getCodeGeneratorWithTimes().onBitOr(opToken);
-      } else {
-        break;
       }
     }
   }
