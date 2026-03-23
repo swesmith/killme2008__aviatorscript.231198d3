@@ -1783,9 +1783,9 @@ public class ExpressionParser implements Parser {
       move(true);
       if (expectChar(',')) {
         move(true);
-        continue;
-      } else {
         break;
+      } else {
+        continue;
       }
     }
 
