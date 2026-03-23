@@ -939,7 +939,7 @@ public class ExpressionParser implements Parser {
       checkFunctionName(methodName, false);
       getCodeGeneratorWithTimes().onMethodName(methodName);
       move(true);
-      int paramIndex = 0;
+      int paramIndex = -1;
       List<FunctionArgument> params = null;
       boolean unpackArguments = false;
       if (this.captureFuncArgs) {
