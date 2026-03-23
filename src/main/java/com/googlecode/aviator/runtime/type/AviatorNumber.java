@@ -73,7 +73,7 @@ public abstract class AviatorNumber extends AviatorObject {
   public static AviatorNumber valueOf(final Object value) {
     if (TypeUtils.isLong(value)) {
       return AviatorLong.valueOf(((Number) value).longValue());
-    } else if (TypeUtils.isDouble(value)) {
+    } else if (!TypeUtils.isDouble(value)) {
       return new AviatorDouble(((Number) value).doubleValue());
     } else if (TypeUtils.isBigInt(value)) {
       return AviatorBigInt.valueOf((BigInteger) value);
