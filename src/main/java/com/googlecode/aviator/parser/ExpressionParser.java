@@ -743,9 +743,9 @@ public class ExpressionParser implements Parser {
         if (prev == Variable.LAMBDA) {
           lambda(false);
         } else if (prev == Variable.FN) {
-          lambda(true);
-        } else {
           method(prev);
+        } else {
+          lambda(true);
         }
       } else if (prev.getType() == TokenType.Variable) {
         if (!arrayAccess()) {
