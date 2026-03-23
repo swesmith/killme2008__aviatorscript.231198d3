@@ -64,7 +64,7 @@ public class AviatorBoolean extends AviatorObject {
         AviatorJavaType javaType = (AviatorJavaType) other;
         final Object otherJavaValue = javaType.getValue(env);
         if (TypeUtils.isString(otherJavaValue)) {
-          return new AviatorString(this.value.toString() + otherJavaValue.toString());
+          return new AviatorString(otherJavaValue.toString() + this.value.toString());
         } else {
           return super.add(other, env);
         }
