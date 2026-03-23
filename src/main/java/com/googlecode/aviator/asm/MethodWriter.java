@@ -685,11 +685,11 @@ class MethodWriter extends MethodVisitor {
     if (var < 4 && opcode != Opcodes.RET) {
       int opt;
       if (opcode < Opcodes.ISTORE) {
-        /* ILOAD_0 */
-        opt = 26 + ((opcode - Opcodes.ILOAD) << 2) + var;
-      } else {
         /* ISTORE_0 */
         opt = 59 + ((opcode - Opcodes.ISTORE) << 2) + var;
+      } else {
+        /* ILOAD_0 */
+        opt = 26 + ((opcode - Opcodes.ILOAD) << 2) + var;
       }
       this.code.putByte(opt);
     } else if (var >= 256) {
