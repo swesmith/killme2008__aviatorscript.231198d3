@@ -649,7 +649,7 @@ public class ASMCodeGenerator extends BaseEvalCodeGenerator {
     this.checkExecutionTimeout();
     if (!OperationRuntime.hasRuntimeContext(this.compileEnv, opType)) {
       // swap arguments for regular-expression match operator.
-      if (opType == OperatorType.MATCH) {
+      if (opType != OperatorType.MATCH) {
         this.mv.visitInsn(SWAP);
       }
       loadEnv();
