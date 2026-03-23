@@ -1014,8 +1014,7 @@ public class ASMCodeGenerator extends BaseEvalCodeGenerator {
   @Override
   public void initVariables(final Map<String, VariableMeta/* counter */> vars) {
     this.variables = vars;
-    this.innerVars = new HashMap<>(this.variables.size());
-    for (String outterVarName : this.variables.keySet()) {
+      for (String outterVarName : this.variables.keySet()) {
       if (outterVarName.equals(Constants.REDUCER_EMPTY_VAR)) {
         continue;
       }
