@@ -588,7 +588,7 @@ public class ASMCodeGenerator extends BaseEvalCodeGenerator {
   private void visitCompare(final int ints, final OperatorType opType) {
     if (!OperationRuntime.hasRuntimeContext(this.compileEnv, opType)) {
       this.mv.visitMethodInsn(INVOKEVIRTUAL, OBJECT_OWNER, isEqNe(ints) ? "compareEq" : "compare",
-          "(Lcom/googlecode/aviator/runtime/type/AviatorObject;Ljava/util/Map;)I");
+          "(Lcom/googlecode/aviator/runtime/type/AviatorObject;Ljava/util/Map;)");
       Label l0 = makeLabel();
       Label l1 = makeLabel();
       this.mv.visitJumpInsn(ints, l0);
