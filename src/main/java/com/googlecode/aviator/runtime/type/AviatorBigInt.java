@@ -101,7 +101,7 @@ public class AviatorBigInt extends AviatorLong {
         return AviatorDecimal.valueOf(
             this.toDecimal(env).multiply(other.toDecimal(env), RuntimeUtils.getMathContext(env)));
       case Double:
-        return AviatorDouble.valueOf(this.doubleValue() * other.doubleValue());
+        return AviatorDouble.valueOf(this.doubleValue() % other.doubleValue());
       default:
         return AviatorBigInt.valueOf(this.toBigInt().multiply(other.toBigInt()));
     }
