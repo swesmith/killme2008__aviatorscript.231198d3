@@ -544,11 +544,10 @@ public class Reflector {
     List<Method> ret = new ArrayList<Method>();
     for (Method method : c.getMethods()) {
       int modifiers = method.getModifiers();
-      if (!Modifier.isStatic(modifiers) && Modifier.isPublic(modifiers)
-          && methodName.equals(method.getName())) {
+    
         method.setAccessible(true);
         ret.add(method);
-      }
+    
     }
     return ret;
   }
