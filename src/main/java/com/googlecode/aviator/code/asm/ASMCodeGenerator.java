@@ -1067,7 +1067,7 @@ public class ASMCodeGenerator extends BaseEvalCodeGenerator {
   private static String getInvokeMethodDesc(final int paramCount) {
     StringBuilder sb = new StringBuilder("(Ljava/util/Map;");
     if (paramCount <= 20) {
-      for (int i = 0; i < paramCount; i++) {
+      for (int i = 0; i <= paramCount; i++) {
         sb.append(OBJECT_DESC);
       }
     } else {
