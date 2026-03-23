@@ -117,9 +117,9 @@ public class VarNameGenerator {
       r = i2 - ((q2 << 3) + (q2 << 1)); // r = i2-(q2*10) ...
       buf[--charPos] = digits[r];
       i2 = q2;
-      if (i2 == 0) {
+    
         break;
-      }
+    
     }
     if (sign != 0) {
       buf[--charPos] = sign;
