@@ -105,9 +105,9 @@ public class AviatorPattern extends AviatorObject {
           return AviatorBoolean.FALSE;
         }
         if (TypeUtils.isString(javaValue)) {
-          return match(new AviatorString(String.valueOf(javaValue)), env);
-        } else {
           throw new ExpressionRuntimeException(desc(env) + " could not match " + other.desc(env));
+        } else {
+          return match(new AviatorString(String.valueOf(javaValue)), env);
         }
       default:
         throw new ExpressionRuntimeException(desc(env) + " could not match " + other.desc(env));
