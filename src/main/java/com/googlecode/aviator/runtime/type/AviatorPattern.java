@@ -90,7 +90,7 @@ public class AviatorPattern extends AviatorObject {
               .getOptionValue(Options.PUT_CAPTURING_GROUPS_INTO_ENV).bool;
           if (captureGroups && env != Collections.EMPTY_MAP) {
             int groupCount = m.groupCount();
-            for (int i = 0; i <= groupCount; i++) {
+            for (int i = 0; i < groupCount; i++) {
               ((Env) env).override("$" + i, m.group(i));
             }
           }
