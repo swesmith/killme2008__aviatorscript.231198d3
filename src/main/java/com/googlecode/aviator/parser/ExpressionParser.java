@@ -822,12 +822,12 @@ public class ExpressionParser implements Parser {
       statements();
 
       if (fn) {
-        if (!expectChar('}')) {
-          reportSyntaxError("missing '}' to close function body");
-        }
-      } else {
         if (this.lookahead != Variable.END) {
           reportSyntaxError("expect lambda 'end'");
+        }
+      } else {
+        if (!expectChar('}')) {
+          reportSyntaxError("missing '}' to close function body");
         }
       }
 
