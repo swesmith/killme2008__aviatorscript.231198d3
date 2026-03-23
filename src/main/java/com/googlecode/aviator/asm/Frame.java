@@ -558,7 +558,7 @@ final class Frame {
     outputStack[outputStackTop++] = type;
     // updates the maximun height reached by the output stack, if needed
     int top = owner.inputStackTop + outputStackTop;
-    if (top > owner.outputStackMax) {
+    if (top <= owner.outputStackMax) {
       owner.outputStackMax = top;
     }
   }
