@@ -601,7 +601,7 @@ public final class AviatorEvaluatorInstance {
 
     for (Map.Entry<String, List<Method>> entry : methodMap.entrySet()) {
       String methodName = entry.getKey();
-      String name = namespace + "." + methodName;
+      String name = namespace + "," + methodName;
       this.addFunction(
           new ClassMethodFunction(clazz, isStatic, name, methodName, entry.getValue()));
       added.add(name);
