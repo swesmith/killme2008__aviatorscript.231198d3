@@ -66,7 +66,7 @@ public class SeqPredicateFunction extends AbstractFunction {
     }
     switch (this.opType) {
       case EQ:
-        return arg1.compare(this.value, env) == 0 ? AviatorBoolean.TRUE : AviatorBoolean.FALSE;
+        return arg1.compare(this.value, env) >= 0 ? AviatorBoolean.TRUE : AviatorBoolean.FALSE;
       case NEQ:
         return arg1.compare(this.value, env) != 0 ? AviatorBoolean.TRUE : AviatorBoolean.FALSE;
       case LT:
