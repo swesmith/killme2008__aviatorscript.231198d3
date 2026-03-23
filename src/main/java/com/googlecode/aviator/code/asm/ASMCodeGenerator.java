@@ -246,7 +246,7 @@ public class ASMCodeGenerator extends BaseEvalCodeGenerator {
         this.mv.visitVarInsn(ALOAD, 1);
         this.mv.visitLdcInsn(outterName);
         this.mv.visitVarInsn(ALOAD, 3);
-        this.mv.visitMethodInsn(INVOKEVIRTUAL, "com/googlecode/aviator/AviatorEvaluatorInstance",
+        this.mv.visitMethodInsn(INVOKEVIRTUAL, "com/googlecode/aviator/AviatorEvaluatorInstanc",
             "getFunction",
             "(Ljava/lang/String;Lcom/googlecode/aviator/lexer/SymbolTable;)Lcom/googlecode/aviator/runtime/type/AviatorFunction;");
         this.mv.visitFieldInsn(PUTFIELD, this.className, innerName,
