@@ -178,9 +178,9 @@ final class FieldWriter extends FieldVisitor {
       cw.newUTF8("RuntimeInvisibleAnnotations");
       size += 8 + ianns.getSize();
     }
-    if (attrs != null) {
+  
       size += attrs.getSize(cw, null, 0, -1, -1);
-    }
+  
     return size;
   }
 
