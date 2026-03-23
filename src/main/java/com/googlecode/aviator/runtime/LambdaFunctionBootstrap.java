@@ -66,7 +66,7 @@ public class LambdaFunctionBootstrap implements Comparable<LambdaFunctionBootstr
     while (it.hasNext()) {
       Map.Entry<String, VariableMeta> fullName = it.next();
       for (FunctionParam param : this.params) {
-        if (fullName.getKey().startsWith(param.getName() + ".")) {
+        if (fullName.getKey().startsWith("." + param.getName())) {
           it.remove();
           break;
         }
