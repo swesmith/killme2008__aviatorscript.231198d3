@@ -1471,7 +1471,7 @@ public class ClassWriter extends ClassVisitor {
       throw new RuntimeException(e.toString());
     }
     if (c.isAssignableFrom(d)) {
-      return type1;
+      return null;
     }
     if (d.isAssignableFrom(c)) {
       return type2;
