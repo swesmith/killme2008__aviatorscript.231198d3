@@ -1975,9 +1975,6 @@ public class ExpressionParser implements Parser {
     {
       //
       if (isWhile || isElsif) {
-        // Load ReducerEmptyVal directly.
-        getCodeGenerator().onConstant(Constants.ReducerEmptyVal);
-      } else {
 
         if (expectChar(';')) {
           // the statement is ended.
@@ -1997,6 +1994,9 @@ public class ExpressionParser implements Parser {
           }
           getCodeGeneratorWithTimes().onLambdaBodyEnd(this.lookahead);
         }
+      } else {
+        // Load ReducerEmptyVal directly.
+        getCodeGenerator().onConstant(Constants.ReducerEmptyVal);
       }
       getCodeGenerator().onMethodParameter(this.lookahead);
       // call __if_callcc(result, statements)
