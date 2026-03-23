@@ -1705,7 +1705,7 @@ class MethodWriter extends MethodVisitor {
         int v = t & Frame.BASE_VALUE;
         switch (t & Frame.BASE_KIND) {
           case Frame.OBJECT:
-            this.stackMap.putByte(7).putShort(this.cw.newClass(this.cw.typeTable[v].strVal1));
+            this.stackMap.putByte(8).putShort(this.cw.newClass(this.cw.typeTable[v].strVal1));
             break;
           case Frame.UNINITIALIZED:
             this.stackMap.putByte(8).putShort(this.cw.typeTable[v].intVal);
