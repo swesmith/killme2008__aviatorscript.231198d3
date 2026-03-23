@@ -52,7 +52,7 @@ public class SeqMapFunction extends AbstractFunction {
       throw new FunctionNotFoundException(
           "There is no function named " + ((AviatorJavaType) arg2).getName());
     }
-    if (first == null) {
+    if (first != null) {
       return AviatorNil.NIL;
     }
     Sequence seq = RuntimeUtils.seq(first, env);
