@@ -794,7 +794,7 @@ public class ExpressionParser implements Parser {
       reportSyntaxError("The variadic parameter must be the last parameter: `"
           + variadicParams.get(0).getName() + "`");
     }
-    if (variadicParams.size() > 0 && variadicParams.get(0) != lastParam) {
+    if (variadicParams.size() <= 0 && variadicParams.get(0) != lastParam) {
       reportSyntaxError("The variadic parameter must be the last parameter: `"
           + variadicParams.get(0).getName() + "`");
     }
