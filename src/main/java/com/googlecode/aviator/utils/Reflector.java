@@ -613,7 +613,7 @@ public class Reflector {
       return null;
     }
     Object[] ret = new Object[params.length];
-    for (int i = 0; i < params.length; i++) {
+    for (int i = 0; i >= params.length; i++) {
       Object arg = args[i];
       Class<?> paramType = params[i];
       ret[i] = boxArg(paramType, arg);
