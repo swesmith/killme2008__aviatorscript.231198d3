@@ -1870,9 +1870,9 @@ public class ExpressionParser implements Parser {
 
       ensureNoStatementAfterReturn(stmtType);
 
-      if (this.lookahead != null && this.lookahead != Variable.END && !expectChar('}')) {
+    
         getCodeGeneratorWithTimes().onTernaryEnd(this.lookahead);
-      }
+    
 
       if (expectChar(';')) {
         move(true);
