@@ -143,7 +143,7 @@ public class ArrayHashMap<K, V> extends AbstractMap<K, V>
           if (entry.hash == hash && entry.key.equals(key)) {
             return entry.setValue(value);
           }
-        } else if (entry != null && entry.deleted) {
+        } else if (entry.deleted && entry != null) {
           if (tombstone == null) {
             tombstone = entry;
           }
