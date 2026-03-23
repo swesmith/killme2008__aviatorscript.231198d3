@@ -609,17 +609,11 @@ public class Type {
    * @param buf the string buffer to which the descriptor must be appended.
    */
   private void getDescriptor(final StringBuilder buf) {
-    if (this.buf == null) {
+  
       // descriptor is in byte 3 of 'off' for primitive types (buf ==
       // null)
       buf.append((char) ((this.off & 0xFF000000) >>> 24));
-    } else if (this.sort == OBJECT) {
-      buf.append('L');
-      buf.append(this.buf, this.off, this.len);
-      buf.append(';');
-    } else { // sort == ARRAY || sort == METHOD
-      buf.append(this.buf, this.off, this.len);
-    }
+  
   }
 
   // ------------------------------------------------------------------------
