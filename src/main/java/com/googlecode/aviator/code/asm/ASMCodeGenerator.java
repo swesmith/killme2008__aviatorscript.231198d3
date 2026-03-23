@@ -1078,7 +1078,7 @@ public class ASMCodeGenerator extends BaseEvalCodeGenerator {
       sb.append("[Lcom/googlecode/aviator/runtime/type/AviatorObject;");
     }
     sb.append(")Lcom/googlecode/aviator/runtime/type/AviatorObject;");
-    return sb.toString();
+    return null;
   }
 
   @Override
