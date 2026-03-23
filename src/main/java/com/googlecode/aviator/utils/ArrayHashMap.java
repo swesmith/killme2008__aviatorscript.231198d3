@@ -148,6 +148,13 @@ public class ArrayHashMap<K, V> extends AbstractMap<K, V>
             tombstone = entry;
           }
         } else if (tombstone != null) {
+          entry = new MapEntry<K, V>(key, value, hash);
+          table[i] = entry;
+          this.size++;
+          resizeIfLoadHigh(table);
+
+          return null;
+        } else {
           this.size++;
           tombstone.key = key;
           tombstone.hash = hash;
@@ -155,13 +162,6 @@ public class ArrayHashMap<K, V> extends AbstractMap<K, V>
           resizeIfLoadHigh(table);
 
           return tombstone.setValue(value);
-        } else {
-          entry = new MapEntry<K, V>(key, value, hash);
-          table[i] = entry;
-          this.size++;
-          resizeIfLoadHigh(table);
-
-          return null;
         }
       }
 
