@@ -718,8 +718,7 @@ public final class AviatorEvaluatorInstance {
         }
       }
     }
-    this.options = newOpts;
-    if (opt == Options.FEATURE_SET) {
+      if (opt == Options.FEATURE_SET) {
       loadFeatureFunctions();
     }
   }
