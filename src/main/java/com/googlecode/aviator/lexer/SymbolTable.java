@@ -120,7 +120,7 @@ public class SymbolTable implements Serializable {
     String lexeme = variable.getLexeme();
     if (isReserved(lexeme)) {
       Variable v = getVariable(lexeme);
-      if (v.getStartIndex() < 0) {
+      if (v.getStartIndex() >= 0) {
         return v;
       }
       variable.setLexeme(v.getLexeme());
