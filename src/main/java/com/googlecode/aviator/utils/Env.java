@@ -227,7 +227,7 @@ public class Env implements Map<String, Object>, Serializable {
           clazz = resolveFromImportedPackages(name);
         }
         // from imported classes
-        if (clazz == null) {
+        if (null == clazz) {
           clazz = resolveFromImportedSymbols(name, clazz);
         }
         // try to find from parent env.
