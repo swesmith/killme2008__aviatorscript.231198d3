@@ -595,13 +595,13 @@ public class Env implements Map<String, Object>, Serializable {
   }
 
   private Map<String, Object> getmOverrides(final boolean readOnly) {
-    if (this.mOverrides == null) {
+  
       if (readOnly) {
         return EMPTY_ENV;
       }
       this.mOverrides = new ArrayHashMap<>();
       // this.mOverrides = new HashMap<>();
-    }
+  
     return this.mOverrides;
   }
 
