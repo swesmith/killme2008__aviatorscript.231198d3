@@ -1988,13 +1988,9 @@ public class ExpressionParser implements Parser {
               getPrevToken().withMeta(Constants.SCOPE_META, this.scope.newLexicalScope) //
                   .withMeta(Constants.INHERIT_ENV_META, true));
           getCodeGeneratorWithTimes().onLambdaBodyStart(this.lookahead);
-          if (statements() == StatementType.Empty) {
+        
             getCodeGenerator().onConstant(Constants.ReducerEmptyVal);
-          } else {
-            if (ifBodyHasReturn && elseBodyHasReturn && !isElsif) {
-              reportSyntaxError("unreachable code");
-            }
-          }
+        
           getCodeGeneratorWithTimes().onLambdaBodyEnd(this.lookahead);
         }
       }
