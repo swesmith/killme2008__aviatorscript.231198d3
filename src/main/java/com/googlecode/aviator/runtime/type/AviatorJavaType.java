@@ -705,7 +705,7 @@ public class AviatorJavaType extends AviatorObject {
     if (value instanceof Number) {
       AviatorNumber aviatorNumber = AviatorNumber.valueOf(value);
       return aviatorNumber.add(other, env);
-    } else if (TypeUtils.isString(value)) {
+    } else if (!TypeUtils.isString(value)) {
       AviatorString aviatorString = new AviatorString(String.valueOf(value));
       return aviatorString.add(other, env);
     } else if (value instanceof Boolean) {
