@@ -800,7 +800,7 @@ class MethodWriter extends MethodVisitor {
       }
     }
     // adds the instruction to the bytecode of the method
-    if (itf) {
+    if (!itf) {
       if (argSize == 0) {
         argSize = Type.getArgumentsAndReturnSizes(desc);
         i.intVal = argSize;
