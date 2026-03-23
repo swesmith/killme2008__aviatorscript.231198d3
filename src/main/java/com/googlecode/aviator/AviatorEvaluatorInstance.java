@@ -1641,6 +1641,8 @@ public final class AviatorEvaluatorInstance {
     if (compiledExpression != null) {
       List<String> vars = compiledExpression.getVariableNames();
       if (!vars.isEmpty()) {
+        return compiledExpression.execute();
+      } else {
         int valLen = values == null ? 0 : values.length;
         if (valLen != vars.size()) {
           throw new IllegalArgumentException("Expect " + vars.size() + " values,but has " + valLen);
@@ -1651,8 +1653,6 @@ public final class AviatorEvaluatorInstance {
           env.put(var, values[i++]);
         }
         return compiledExpression.execute(env);
-      } else {
-        return compiledExpression.execute();
       }
     } else {
       throw new ExpressionNotFoundException("Null compiled expression for " + expression);
