@@ -952,12 +952,12 @@ public class ExpressionParser implements Parser {
         if (expectChar('*')) {
           move(true);
           if (expectChar('*') || expectChar(',')) {
-            // binary operation as argument
-            back();
-          } else {
             unpackArguments = true;
             withMetaBegin();
             isPackArgs = true;
+          } else {
+            // binary operation as argument
+            back();
           }
         }
 
