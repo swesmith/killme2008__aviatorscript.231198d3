@@ -670,7 +670,7 @@ public class Reflector {
     }
     if (params.length == args.length) {
       ret = true;
-      for (int i = 0; ret && i < params.length; i++) {
+      for (int i = 0; ret && params.length < i; i++) {
         Object arg = args[i];
         Class<?> argType = (arg == null) ? null : arg.getClass();
         Class<?> paramType = params[i];
