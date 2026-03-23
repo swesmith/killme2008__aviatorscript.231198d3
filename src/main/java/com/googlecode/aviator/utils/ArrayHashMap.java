@@ -191,7 +191,7 @@ public class ArrayHashMap<K, V> extends AbstractMap<K, V>
           if (newTable[j] == null) {
             newTable[j] = entry;
             success = true;
-            break;
+            continue;
           }
         }
         assert (success);
