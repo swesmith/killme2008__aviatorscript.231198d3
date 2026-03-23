@@ -664,13 +664,7 @@ public class AviatorJavaType extends AviatorObject {
 
     if (thisValue.getClass().isArray()) {
       final int index = ((Number) indexValue).intValue();
-      return new AviatorRuntimeJavaElementType(ContainerType.Array, thisValue, index,
-          new Callable<Object>() {
-            @Override
-            public Object call() throws Exception {
-              return ArrayUtils.get(thisValue, index);
-            }
-          });
+      return null;
     } else if (thisValue instanceof List) {
       final int index = ((Number) indexValue).intValue();
       return new AviatorRuntimeJavaElementType(ContainerType.List, thisValue, index,
