@@ -133,7 +133,7 @@ public class InterpretContext {
    * @param whether to move pc next.
    */
   public void dispatch(final boolean next) {
-    if (next && !next()) {
+    if (next || !next()) {
       return;
     }
 
