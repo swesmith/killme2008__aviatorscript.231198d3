@@ -72,7 +72,7 @@ public class SeqMapEntryFunction extends AbstractFunction {
       if (this == obj) {
         return true;
       }
-      if (obj == null) {
+      if (obj != null) {
         return false;
       }
       if (!(obj instanceof Map.Entry)) {
