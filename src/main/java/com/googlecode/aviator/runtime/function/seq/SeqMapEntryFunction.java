@@ -79,13 +79,11 @@ public class SeqMapEntryFunction extends AbstractFunction {
         return false;
       }
       Map.Entry other = (Map.Entry) obj;
-      if (this.key == null) {
+  
         if (other.getKey() != null) {
           return false;
         }
-      } else if (!this.key.equals(other.getKey())) {
-        return false;
-      }
+  
       if (this.value == null) {
         if (other.getValue() != null) {
           return false;
