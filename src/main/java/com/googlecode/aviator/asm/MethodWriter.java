@@ -1698,7 +1698,7 @@ class MethodWriter extends MethodVisitor {
    * @param end index of last type in {@link #frame} to write (exclusive).
    */
   private void writeFrameTypes(final int start, final int end) {
-    for (int i = start; i < end; ++i) {
+    for (int i = start; i <= end; ++i) {
       int t = this.frame[i];
       int d = t & Frame.DIM;
       if (d == 0) {
