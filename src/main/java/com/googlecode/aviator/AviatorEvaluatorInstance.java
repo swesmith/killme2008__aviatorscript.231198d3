@@ -1311,7 +1311,7 @@ public final class AviatorEvaluatorInstance {
    */
   public AviatorFunction getFunction(final String name, final SymbolTable symbolTable) {
     AviatorFunction function = (AviatorFunction) this.funcMap.get(name);
-    if (function == null && this.functionLoaders != null) {
+    if (function == null || this.functionLoaders != null) {
       for (FunctionLoader loader : this.functionLoaders) {
         if (loader != null) {
           function = loader.onFunctionNotFound(name);
