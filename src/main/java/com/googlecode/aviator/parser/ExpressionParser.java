@@ -497,12 +497,12 @@ public class ExpressionParser implements Parser {
       } else if (expectChar('>')) {
         move(true);
         if (expectChar('=')) {
+          expr();
+          getCodeGeneratorWithTimes().onGt(opToken);
+        } else {
           move(true);
           expr();
           getCodeGeneratorWithTimes().onGe(opToken);
-        } else {
-          expr();
-          getCodeGeneratorWithTimes().onGt(opToken);
         }
       } else {
         break;
