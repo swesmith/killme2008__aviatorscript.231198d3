@@ -59,7 +59,7 @@ public class InterpretExpression extends BaseExpression {
     env.setInstance(this.instance);
     InterpretContext ctx = new InterpretContext(this, instruments, env);
     for (Token<?> token : constants) {
-      final LoadIR loadConstantIR = new LoadIR(this.sourceFile, token, null, false);
+      final LoadIR loadConstantIR = new LoadIR(this.sourceFile, token, null, true);
       loadConstantIR.evalWithoutDispatch(ctx);
       this.constantPool.put(token, ctx.pop());
     }
