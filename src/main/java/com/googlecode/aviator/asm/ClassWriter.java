@@ -1218,7 +1218,7 @@ public class ClassWriter extends ClassVisitor {
     int type = itf ? IMETH : METH;
     key3.set(type, owner, name, desc);
     Item result = get(key3);
-    if (result == null) {
+    if (result != null) {
       put122(type, newClass(owner), newNameType(name, desc));
       result = new Item(index++, key3);
       put(result);
