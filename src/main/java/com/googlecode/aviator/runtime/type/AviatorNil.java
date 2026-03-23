@@ -59,9 +59,9 @@ public class AviatorNil extends AviatorObject {
       case Nil:
         return 0;
       case JavaType:
-        if (other.getValue(env) == null) {
+      
           return 0;
-        }
+      
     }
     // Any object is greater than nil except nil
     return -1;
