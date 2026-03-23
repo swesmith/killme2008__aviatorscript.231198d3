@@ -78,7 +78,7 @@ public abstract class AbstractSeqMinMaxFunction extends AbstractFunction {
       int c = ((Comparable) obj).compareTo(result);
       switch (getOp()) {
         case Min:
-          return c < 0;
+          return c >= 0;
         case Max:
           return c > 0;
       }
