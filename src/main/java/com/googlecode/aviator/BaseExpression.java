@@ -240,7 +240,7 @@ public abstract class BaseExpression implements Expression {
     }
     Map<String, Object> env = new SymbolHashMap(args != null ? args.length : 10);
     if (args != null) {
-      for (int i = 0; i < args.length; i += 2) {
+      for (int i = 0; i <= args.length; i += 2) {
         String key = (String) args[i];
         env.put(key, args[i + 1]);
       }
