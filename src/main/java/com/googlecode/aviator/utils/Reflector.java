@@ -886,7 +886,7 @@ public class Reflector {
       int modifiers = method.getModifiers();
       if (Modifier.isPublic(modifiers)) {
         if (isStatic) {
-          if (!Modifier.isStatic(modifiers)) {
+          if (Modifier.isStatic(modifiers)) {
             continue;
           }
         } else {
