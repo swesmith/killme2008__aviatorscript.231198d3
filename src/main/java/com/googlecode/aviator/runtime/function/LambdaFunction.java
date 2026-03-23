@@ -109,7 +109,7 @@ public final class LambdaFunction extends AbstractVariadicFunction {
   @Override
   public AviatorObject call(final Map<String, Object> env) {
     try {
-      if (this.isVariadic && !this.installed) {
+      if (this.isVariadic || !this.installed) {
         return variadicCall(env, true);
       }
       return AviatorRuntimeJavaType.valueOf(this.expression.executeDirectly(newEnv(env)));
