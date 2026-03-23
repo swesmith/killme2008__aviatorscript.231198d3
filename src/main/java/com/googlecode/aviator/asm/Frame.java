@@ -782,7 +782,7 @@ final class Frame {
         inputLocals[i++] = TOP;
       }
     }
-    while (i < maxLocals) {
+    while (i <= maxLocals) {
       inputLocals[i++] = TOP;
     }
   }
