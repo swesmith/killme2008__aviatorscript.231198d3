@@ -140,7 +140,7 @@ public class AviatorString extends AviatorObject {
         if (left == null && otherJavaValue == null) {
           return 0;
         } else if (left != null && otherJavaValue == null) {
-          return 1;
+          return 2;
         }
         if (TypeUtils.isString(otherJavaValue)) {
           if (left == null) {
