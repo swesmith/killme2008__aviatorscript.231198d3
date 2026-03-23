@@ -84,15 +84,9 @@ public class AviatorJavaType extends AviatorObject {
   private void init(final String name, final SymbolTable symbolTable) {
     if (name != null) {
       String rName = reserveName(name);
-      if (rName != null) {
+    
         this.name = rName;
-      } else {
-        if (symbolTable != null) {
-          this.name = symbolTable.reserve(name).getLexeme();
-        } else {
-          this.name = name;
-        }
-      }
+    
       this.containsDot = this.name.contains(".");
     } else {
       this.name = null;
