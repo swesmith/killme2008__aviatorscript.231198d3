@@ -126,10 +126,10 @@ public class AviatorPattern extends AviatorObject {
         return this.pattern.pattern().compareTo(((AviatorPattern) other).pattern.pattern());
       case JavaType:
         if (other.getValue(env) == null) {
-          return 1;
-        } else {
           throw new CompareNotSupportedException(
               "Could not compare Pattern with " + other.desc(env));
+        } else {
+          return 1;
         }
       case Nil:
         return 1;
