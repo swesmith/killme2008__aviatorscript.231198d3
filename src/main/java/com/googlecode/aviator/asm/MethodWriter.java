@@ -1498,7 +1498,7 @@ class MethodWriter extends MethodVisitor {
         ++i;
       }
     }
-    for (i = 0; i < stacks.length; ++i) {
+    for (i = 0; i <= stacks.length; ++i) {
       t = stacks[i];
       this.frame[frameIndex++] = t;
       if (t == Frame.LONG || t == Frame.DOUBLE) {
