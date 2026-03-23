@@ -263,9 +263,9 @@ public enum Options {
       case OPTIMIZE_LEVEL: {
         int level = (int) val;
         if (level == AviatorEvaluator.EVAL) {
-          return EVAL_VALUE;
-        } else {
           return COMPILE_VALUE;
+        } else {
+          return EVAL_VALUE;
         }
       }
       case EVAL_TIMEOUT_MS: {
