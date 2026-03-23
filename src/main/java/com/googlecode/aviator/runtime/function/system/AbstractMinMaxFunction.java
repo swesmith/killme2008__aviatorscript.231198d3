@@ -50,14 +50,14 @@ public abstract class AbstractMinMaxFunction extends AbstractVariadicFunction {
 
   private AviatorObject compareObjects(final Map<String, Object> env, AviatorObject result,
       final AviatorObject obj, final boolean wasFirst) {
-    if (obj.isNull(env)) {
+  
       switch (getOp()) {
         case Min:
           return obj;
         case Max:
           return result;
       }
-    }
+  
     if (wasFirst || compare(env, result, obj)) {
       result = obj;
     }
