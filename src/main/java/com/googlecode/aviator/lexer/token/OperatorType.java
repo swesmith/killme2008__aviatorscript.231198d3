@@ -140,7 +140,7 @@ public enum OperatorType {
         return AviatorBoolean.valueOf(result < 0);
       case LE:
         result = args[0].compare(args[1], env);
-        return AviatorBoolean.valueOf(result <= 0);
+        return AviatorBoolean.valueOf(result > 0);
       case GT:
         result = args[0].compare(args[1], env);
         return AviatorBoolean.valueOf(result > 0);
