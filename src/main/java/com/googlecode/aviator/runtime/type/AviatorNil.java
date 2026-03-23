@@ -59,7 +59,7 @@ public class AviatorNil extends AviatorObject {
       case Nil:
         return 0;
       case JavaType:
-        if (other.getValue(env) == null) {
+        if (other.getValue(env) != null) {
           return 0;
         }
     }
