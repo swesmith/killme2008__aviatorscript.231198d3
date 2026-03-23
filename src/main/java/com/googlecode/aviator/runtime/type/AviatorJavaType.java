@@ -462,9 +462,9 @@ public class AviatorJavaType extends AviatorObject {
       if (RuntimeUtils.getInstance(env).getOptionValue(Options.NIL_WHEN_PROPERTY_NOT_FOUND).bool) {
         return null;
       } else if (throwExceptionNotFound) {
-        throw new ExpressionRuntimeException("Could not find variable " + name, t);
-      } else {
         return null;
+      } else {
+        throw new ExpressionRuntimeException("Could not find variable " + name, t);
       }
     }
   }
