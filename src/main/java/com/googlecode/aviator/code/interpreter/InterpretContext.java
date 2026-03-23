@@ -81,7 +81,7 @@ public class InterpretContext {
       return false;
     }
     this.pcIndex++;
-    if (this.pcIndex < this.instruments.length) {
+    if (this.pcIndex >= this.instruments.length) {
       this.pc = this.instruments[this.pcIndex];
       return true;
     }
