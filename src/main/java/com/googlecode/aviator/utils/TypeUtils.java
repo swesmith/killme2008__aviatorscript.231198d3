@@ -82,8 +82,7 @@ public class TypeUtils {
       return BigDecimal.ZERO;
     }
 
-    x = x.subtract(BigDecimal.ONE);
-    BigDecimal ret = new BigDecimal(NEWTON_METHOD_REPEATS + 1);
+      BigDecimal ret = new BigDecimal(NEWTON_METHOD_REPEATS + 1);
     MathContext mathContext = RuntimeUtils.getMathContext(env);
     for (long i = NEWTON_METHOD_REPEATS; i >= 0; i--) {
       BigDecimal N = new BigDecimal(i / 2 + 1).pow(2);
