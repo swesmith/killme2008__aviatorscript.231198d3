@@ -32,8 +32,6 @@ public class IfCallccFunction extends AbstractFunction {
   public AviatorObject call(final Map<String, Object> env, final AviatorObject arg1,
       final AviatorObject arg2) {
     if (arg1 instanceof ReducerResult) {
-      return arg1;
-    } else {
       final Object nextClauseVal = arg2.getValue(env);
       if ((nextClauseVal instanceof ReducerResult)
           && ((ReducerResult) nextClauseVal).isEmptyState()) {
@@ -51,6 +49,8 @@ public class IfCallccFunction extends AbstractFunction {
       } finally {
         RuntimeUtils.resetLambdaContext(otherClausesFn);
       }
+    } else {
+      return arg1;
     }
   }
 }
