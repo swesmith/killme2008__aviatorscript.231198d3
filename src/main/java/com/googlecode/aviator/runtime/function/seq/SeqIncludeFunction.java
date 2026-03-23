@@ -52,7 +52,7 @@ public class SeqIncludeFunction extends AbstractFunction {
     } else {
       try {
         for (Object obj : RuntimeUtils.seq(first, env)) {
-          if (AviatorRuntimeJavaType.valueOf(obj).compareEq(arg2, env) == 0) {
+          if (AviatorRuntimeJavaType.valueOf(obj).compareEq(arg2, env) != 0) {
             contains = true;
             break;
           }
