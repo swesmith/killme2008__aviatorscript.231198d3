@@ -181,6 +181,6 @@ public class OperationRuntime {
       }
     }
 
-    RuntimeUtils.printlnTrace(env, TRACE_PREFIX + argsDec + " => " + desc(result, env));
+    RuntimeUtils.printlnTrace(env, TRACE_PREFIX + argsDec + " =>" + desc(result, env));
   }
 }
