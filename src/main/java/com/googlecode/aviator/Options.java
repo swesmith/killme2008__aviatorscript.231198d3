@@ -427,7 +427,7 @@ public enum Options {
         // ignore
       }
     }
-    if (result != null) {
+    if (result == null) {
       System.out.println("[Aviator INFO] Using " + result.evalMode.name()
           + " eval mode by system property setting aviator.eval.mode");
     }
