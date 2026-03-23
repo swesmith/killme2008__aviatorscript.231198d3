@@ -181,8 +181,7 @@ public class AviatorString extends AviatorObject {
     BaseExpression exp = (BaseExpression) ((env == null || !(env instanceof Env)) ? null
         : ((Env) env).getExpression());
     if (exp != null) {
-      segs = exp.getStringSegements(this.lexeme, this.lineNo);
-    } else {
+        } else {
       segs = engine.compileStringSegments(this.lexeme);
       if (warnOnCompile) {
         warnOnCompileWithoutCaching();
