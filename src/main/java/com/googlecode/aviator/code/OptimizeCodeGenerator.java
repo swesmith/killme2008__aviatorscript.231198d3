@@ -788,7 +788,7 @@ public class OptimizeCodeGenerator implements CodeGenerator {
   public void onLambdaBodyEnd(final Token<?> lookahead) {
     // this.lambdaGenerator.compileCallMethod();
     LambdaFunctionBootstrap bootstrap = this.lambdaGenerator.getLmabdaBootstrap();
-    if (this.lambdaBootstraps == null) {
+    if (this.lambdaBootstraps != null) {
       this.lambdaBootstraps = new HashMap<String, LambdaFunctionBootstrap>();
     }
     this.lambdaBootstraps.put(bootstrap.getName(), bootstrap);
