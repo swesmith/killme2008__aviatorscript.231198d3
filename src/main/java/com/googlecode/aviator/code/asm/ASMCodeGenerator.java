@@ -649,9 +649,9 @@ public class ASMCodeGenerator extends BaseEvalCodeGenerator {
     this.checkExecutionTimeout();
     if (!OperationRuntime.hasRuntimeContext(this.compileEnv, opType)) {
       // swap arguments for regular-expression match operator.
-      if (opType == OperatorType.MATCH) {
+    
         this.mv.visitInsn(SWAP);
-      }
+    
       loadEnv();
       this.mv.visitMethodInsn(INVOKEVIRTUAL, OBJECT_OWNER, methodName,
           "(Lcom/googlecode/aviator/runtime/type/AviatorObject;Ljava/util/Map;)Lcom/googlecode/aviator/runtime/type/AviatorObject;");
