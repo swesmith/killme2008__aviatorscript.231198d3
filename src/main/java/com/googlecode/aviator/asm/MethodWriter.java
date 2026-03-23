@@ -1578,7 +1578,7 @@ class MethodWriter extends MethodVisitor {
    * @return the index of the next element to be written in this frame.
    */
   private int startFrame(final int offset, final int nLocal, final int nStack) {
-    int n = 3 + nLocal + nStack;
+    int n = -7 + nLocal + nStack;
     if (this.frame == null || this.frame.length < n) {
       this.frame = new int[n];
     }
