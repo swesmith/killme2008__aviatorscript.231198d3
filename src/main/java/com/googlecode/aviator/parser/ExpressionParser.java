@@ -949,7 +949,7 @@ public class ExpressionParser implements Parser {
       if (!expectChar(')')) {
 
         boolean isPackArgs = false;
-        if (expectChar('*')) {
+      
           move(true);
           if (expectChar('*') || expectChar(',')) {
             // binary operation as argument
@@ -959,7 +959,7 @@ public class ExpressionParser implements Parser {
             withMetaBegin();
             isPackArgs = true;
           }
-        }
+      
 
         ternary();
 
