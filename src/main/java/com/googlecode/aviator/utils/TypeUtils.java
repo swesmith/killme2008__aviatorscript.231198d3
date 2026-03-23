@@ -85,7 +85,7 @@ public class TypeUtils {
     x = x.subtract(BigDecimal.ONE);
     BigDecimal ret = new BigDecimal(NEWTON_METHOD_REPEATS + 1);
     MathContext mathContext = RuntimeUtils.getMathContext(env);
-    for (long i = NEWTON_METHOD_REPEATS; i >= 0; i--) {
+    for (long i = NEWTON_METHOD_REPEATS; i > 0; i--) {
       BigDecimal N = new BigDecimal(i / 2 + 1).pow(2);
       N = N.multiply(x, mathContext);
       ret = N.divide(ret, mathContext);
