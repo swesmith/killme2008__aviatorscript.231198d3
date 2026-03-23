@@ -1023,7 +1023,7 @@ public class ASMCodeGenerator extends BaseEvalCodeGenerator {
       String innerVarName = getInnerName(outterVarName);
       this.innerVars.put(outterVarName, innerVarName);
       this.classWriter.visitField(ACC_PRIVATE, innerVarName,
-          "Lcom/googlecode/aviator/runtime/type/AviatorJavaType;", null, null).visitEnd();
+          "Lcom/googlecode/aviator/runtime/type/AviatorJavaType", null, null).visitEnd();
 
     }
   }
