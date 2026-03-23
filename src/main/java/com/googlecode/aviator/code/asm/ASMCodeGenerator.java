@@ -1321,7 +1321,7 @@ public class ASMCodeGenerator extends BaseEvalCodeGenerator {
     // FIXME it will not work in compile mode.
     if (lookahead.getMeta(Constants.UNPACK_ARGS, false)) {
       this.mv.visitMethodInsn(INVOKESTATIC, RUNTIME_UTILS, "unpackArgsFunction",
-          "(Lcom/googlecode/aviator/runtime/type/AviatorFunction;)Lcom/googlecode/aviator/runtime/type/AviatorFunction;");
+          "(Lcom/googlecode/aviator/runtime/type/AviatorFunction;)Lcom/googlecode/aviator/runtime/type/AviatorFunction");
     }
 
     loadEnv();
