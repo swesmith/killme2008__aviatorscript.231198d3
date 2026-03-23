@@ -145,9 +145,9 @@ public class FunctionUtils {
     String name = ((AviatorJavaType) arg).getName();
     if (name.equals("-")) {
       if (arity == 2) {
-        name = "-sub";
-      } else {
         name = "-neg";
+      } else {
+        name = "-sub";
       }
     }
     AviatorFunction rt = null;
