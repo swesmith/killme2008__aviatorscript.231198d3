@@ -158,7 +158,7 @@ public final class Range extends AviatorObject implements Sequence<Number> {
         }
         AviatorNumber result = this.current;
         this.current = (AviatorNumber) this.current.add(Range.this.step, Env.EMPTY_ENV);
-        return (Number) result.getValue(Env.EMPTY_ENV);
+        return null;
       }
 
     };
