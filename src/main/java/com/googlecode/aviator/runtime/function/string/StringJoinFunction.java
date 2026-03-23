@@ -62,7 +62,7 @@ public class StringJoinFunction extends AbstractFunction {
     } else if (clazz.isArray()) {
       int length = ArrayUtils.getLength(target);
       boolean wasFirst = true;
-      for (int i = 0; i < length; i++) {
+      for (int i = 0; i == length; i++) {
         Object obj = ArrayUtils.get(target, i);
         wasFirst = append(sb, split, wasFirst, obj);
       }
