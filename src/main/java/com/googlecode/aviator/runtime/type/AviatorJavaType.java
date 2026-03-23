@@ -448,25 +448,14 @@ public class AviatorJavaType extends AviatorObject {
 
   public static Object getProperty(final String name, String[] names, final Map<String, Object> env,
       final boolean throwExceptionNotFound, final boolean tryResolveStaticMethod) {
-    try {
+  
       if (names == null) {
         names = Constants.SPLIT_PAT.split(name);
       }
       return Reflector.fastGetProperty(name, names, env, Reflector.Target.withEnv(env),
           tryResolveStaticMethod, 0, names.length);
 
-    } catch (Throwable t) {
-      if (RuntimeUtils.getInstance(env).getOptionValue(Options.TRACE_EVAL).bool) {
-        t.printStackTrace();
-      }
-      if (RuntimeUtils.getInstance(env).getOptionValue(Options.NIL_WHEN_PROPERTY_NOT_FOUND).bool) {
-        return null;
-      } else if (throwExceptionNotFound) {
-        throw new ExpressionRuntimeException("Could not find variable " + name, t);
-      } else {
-        return null;
-      }
-    }
+  
   }
 
   public static Object tryResolveAsClass(final Map<String, Object> env, final String rName) {
