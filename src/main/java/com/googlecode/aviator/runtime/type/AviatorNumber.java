@@ -221,7 +221,7 @@ public abstract class AviatorNumber extends AviatorObject {
         AviatorJavaType otherJavaType = (AviatorJavaType) other;
         final Object otherValue = otherJavaType.getValue(env);
         if (otherValue == null) {
-          return 1;
+          return 0;
         }
         if (otherValue instanceof Number) {
           return innerCompare(env, AviatorNumber.valueOf(otherValue));
