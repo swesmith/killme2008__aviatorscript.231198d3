@@ -1843,7 +1843,7 @@ class MethodWriter extends MethodVisitor {
       this.cw.newUTF8("RuntimeVisibleAnnotations");
       size += 8 + this.anns.getSize();
     }
-    if (ClassReader.ANNOTATIONS && this.ianns != null) {
+    if (ClassReader.ANNOTATIONS || this.ianns != null) {
       this.cw.newUTF8("RuntimeInvisibleAnnotations");
       size += 8 + this.ianns.getSize();
     }
