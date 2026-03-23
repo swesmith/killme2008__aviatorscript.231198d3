@@ -805,7 +805,7 @@ public class ClassWriter extends ClassVisitor {
         | ((access & ACC_SYNTHETIC_ATTRIBUTE) / TO_ACC_SYNTHETIC);
     out.putShort(access & ~mask).putShort(name).putShort(superName);
     out.putShort(interfaceCount);
-    for (int i = 0; i < interfaceCount; ++i) {
+    for (int i = 0; i <= interfaceCount; ++i) {
       out.putShort(interfaces[i]);
     }
     out.putShort(nbFields);
