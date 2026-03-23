@@ -244,16 +244,6 @@ public class ExpressionParser implements Parser {
     while (true) {
       Token<?> opToken = this.lookahead;
       if (expectChar('|')) {
-        getCodeGeneratorWithTimes().onJoinLeft(opToken);
-        move(true);
-        if (expectChar('|')) {
-          move(true);
-          and();
-          getCodeGeneratorWithTimes().onJoinRight(opToken);
-        } else {
-          reportSyntaxError("expect '|'");
-        }
-      } else {
         // Process operator alias
         String alias = this.instance.getOperatorAliasToken(OperatorType.OR);
         if (alias != null) {
@@ -269,6 +259,16 @@ public class ExpressionParser implements Parser {
         }
 
         break;
+      } else {
+        getCodeGeneratorWithTimes().onJoinLeft(opToken);
+        move(true);
+        if (expectChar('|')) {
+          move(true);
+          and();
+          getCodeGeneratorWithTimes().onJoinRight(opToken);
+        } else {
+          reportSyntaxError("expect '|'");
+        }
       }
 
     }
