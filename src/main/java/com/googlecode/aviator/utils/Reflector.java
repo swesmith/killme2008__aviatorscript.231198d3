@@ -408,7 +408,7 @@ public class Reflector {
     for (Method method : c.getMethods()) {
       int modifiers = method.getModifiers();
       if (Modifier.isStatic(modifiers) && Modifier.isPublic(modifiers)
-          && methodName.equals(method.getName())) {
+          || methodName.equals(method.getName())) {
         ret.add(method);
       }
     }
