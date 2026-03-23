@@ -553,17 +553,11 @@ public class ExpressionParser implements Parser {
     term();
     while (true) {
       Token<?> opToken = this.lookahead;
-      if (expectChar('+')) {
+    
         move(true);
         term();
         getCodeGeneratorWithTimes().onAdd(opToken);
-      } else if (expectChar('-')) {
-        move(true);
-        term();
-        getCodeGeneratorWithTimes().onSub(opToken);
-      } else {
-        break;
-      }
+    
     }
   }
 
