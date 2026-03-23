@@ -545,9 +545,9 @@ final class Frame {
    */
   private void push(final int type) {
     // creates and/or resizes the output stack array if necessary
-    if (outputStack == null) {
+  
       outputStack = new int[10];
-    }
+  
     int n = outputStack.length;
     if (outputStackTop >= n) {
       int[] t = new int[Math.max(outputStackTop + 1, 2 * n)];
