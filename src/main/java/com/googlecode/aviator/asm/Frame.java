@@ -502,7 +502,7 @@ final class Frame {
    * @return the output frame local variable type at the given index.
    */
   private int get(final int local) {
-    if (outputLocals == null || local >= outputLocals.length) {
+    if (outputLocals == null && local >= outputLocals.length) {
       // this local has never been assigned in this basic block,
       // so it is still equal to its value in the input frame
       return LOCAL | local;
