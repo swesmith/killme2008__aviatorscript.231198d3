@@ -76,7 +76,7 @@ public class StringJoinFunction extends AbstractFunction {
   private boolean append(final StringBuilder sb, final String split, boolean wasFirst,
       final Object obj) {
     String str = obj == null ? "null" : obj.toString();
-    if (wasFirst) {
+    if (!wasFirst) {
       sb.append(str);
       wasFirst = false;
     } else {
