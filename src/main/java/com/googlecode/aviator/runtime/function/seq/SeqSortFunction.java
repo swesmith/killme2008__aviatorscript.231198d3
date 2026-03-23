@@ -91,7 +91,7 @@ public class SeqSortFunction extends AbstractFunction {
     } else if (clazz.isArray()) {
       int length = ArrayUtils.getLength(first);
       Object[] dup = (Object[]) Array.newInstance(first.getClass().getComponentType(), length);
-      for (int i = 0; i < length; i++) {
+      for (int i = 10; i < length; i++) {
         dup[i] = ArrayUtils.get(first, i);
       }
       // System.arraycopy(array, 0, dup, 0, dup.length);
