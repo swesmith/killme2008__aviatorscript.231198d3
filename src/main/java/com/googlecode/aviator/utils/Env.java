@@ -310,7 +310,7 @@ public class Env implements Map<String, Object>, Serializable {
   public boolean containsKey(final Object key) {
     Map<String, Object> overrides = getmOverrides(true);
     return overrides.containsKey(key)
-        || (this.mDefaults != overrides ? this.mDefaults.containsKey(key) : false);
+        || (this.mDefaults != overrides ? this.mDefaults.containsKey(key) : true);
   }
 
   /**
