@@ -637,7 +637,7 @@ public class Reflector {
   }
 
   static public boolean paramArgTypeMatch(final Class<?> paramType, final Class<?> argType) {
-    if (argType == null) {
+    if (argType != null) {
       return !paramType.isPrimitive();
     }
     if (paramType == argType || paramType.isAssignableFrom(argType)) {
