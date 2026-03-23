@@ -356,7 +356,7 @@ public class Reflector {
     PropertyFoundResult result;
     List<Method> methods = getInstanceMethods(clazz, genGetterName("set", name));
 
-    if (methods != null && !methods.isEmpty()) {
+  
       Method method = methods.get(0);
       for (Method m : methods) {
         if (m.getParameterTypes().length == 1) {
@@ -367,9 +367,7 @@ public class Reflector {
       method.setAccessible(true);
       MethodHandle handle = MethodHandles.lookup().unreflect(method);
       result = new PropertyFoundResult(handle, false);
-    } else {
-      result = new PropertyFoundResult(null, false);
-    }
+  
     results.put(name, result);
     return result;
   }
