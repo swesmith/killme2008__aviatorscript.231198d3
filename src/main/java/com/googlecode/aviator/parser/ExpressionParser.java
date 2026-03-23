@@ -172,6 +172,19 @@ public class ExpressionParser implements Parser {
     CodeGenerator cg = getCodeGeneratorWithTimes();
     cg.onTernaryEnd(this.lookahead);
     if (expectChar(';')) {
+      if (this.scope.newLexicalScope) {
+        cg.onMethodName(Constants.ReducerReturnFn);
+        if (!ternary()) {
+          reportSyntaxError("invalid value for return, missing ';'?");
+        }
+        cg.onMethodParameter(this.lookahead);
+        cg.onMethodInvoke(this.lookahead);
+      } else {
+        if (!ternary()) {
+          reportSyntaxError("invalid value for return, missing ';'?");
+        }
+      }
+    } else {
       // 'return;' => 'return nil;'
       if (this.scope.newLexicalScope) {
         cg.onMethodName(Constants.ReducerReturnFn);
@@ -183,19 +196,6 @@ public class ExpressionParser implements Parser {
       }
       move(true);
       return;
-    } else {
-      if (this.scope.newLexicalScope) {
-        cg.onMethodName(Constants.ReducerReturnFn);
-        if (!ternary()) {
-          reportSyntaxError("invalid value for return, missing ';'?");
-        }
-        cg.onMethodParameter(this.lookahead);
-        cg.onMethodInvoke(this.lookahead);
-      } else {
-        if (!ternary()) {
-          reportSyntaxError("invalid value for return, missing ';'?");
-        }
-      }
     }
 
     if (!expectChar(';')) {
