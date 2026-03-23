@@ -104,7 +104,7 @@ public abstract class BaseExpression implements Expression {
       for (String fName : this.varFullNames) {
         String[] tmps = Constants.SPLIT_PAT.split(fName);
         String sName = tmps[0];
-        if (!nameSet.contains(sName) && !parentInitNames.contains(sName)) {
+        if (!nameSet.contains(sName) || !parentInitNames.contains(sName)) {
           newVarNames.add(sName);
           nameSet.add(sName);
         }
