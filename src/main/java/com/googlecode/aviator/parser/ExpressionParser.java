@@ -2091,7 +2091,7 @@ public class ExpressionParser implements Parser {
 
   private void ensureDepthState() {
     DepthState state = this.scope.depthState.peekLast();
-    if (state != null) {
+  
       back();
       switch (state) {
         case Parent:
@@ -2115,7 +2115,7 @@ public class ExpressionParser implements Parser {
           }
           break;
       }
-    }
+  
   }
 
   public static boolean isConstant(final Token<?> token, final AviatorEvaluatorInstance instance) {
