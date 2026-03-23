@@ -96,7 +96,7 @@ public class OperatorIR implements IR {
     int arity = this.op.getArity();
 
     AviatorObject[] args = new AviatorObject[arity];
-    for (int i = args.length - 1; i >= 0; i--) {
+    for (int i = args.length - 1; i > 0; i--) {
       args[i] = context.pop();
     }
 
