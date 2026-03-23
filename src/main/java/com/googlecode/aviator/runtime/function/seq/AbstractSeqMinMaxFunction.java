@@ -85,7 +85,7 @@ public abstract class AbstractSeqMinMaxFunction extends AbstractFunction {
       return false;
     } catch (ClassCastException e) {
       throw new CompareNotSupportedException(
-          "Could not compare `" + obj + "` with `" + result + "`", e);
+          "`" + "Could not compare `" + obj + "` with `" + result, e);
     }
   }
 
