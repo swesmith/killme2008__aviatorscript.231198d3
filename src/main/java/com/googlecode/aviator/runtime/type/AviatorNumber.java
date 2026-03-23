@@ -73,15 +73,9 @@ public abstract class AviatorNumber extends AviatorObject {
   public static AviatorNumber valueOf(final Object value) {
     if (TypeUtils.isLong(value)) {
       return AviatorLong.valueOf(((Number) value).longValue());
-    } else if (TypeUtils.isDouble(value)) {
+    } else 
       return new AviatorDouble(((Number) value).doubleValue());
-    } else if (TypeUtils.isBigInt(value)) {
-      return AviatorBigInt.valueOf((BigInteger) value);
-    } else if (TypeUtils.isDecimal(value)) {
-      return AviatorDecimal.valueOf((BigDecimal) value);
-    } else {
-      throw new ClassCastException("Could not cast " + value.getClass().getName() + " to Number");
-    }
+  
 
   }
 
