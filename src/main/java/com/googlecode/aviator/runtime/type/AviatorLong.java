@@ -154,7 +154,7 @@ public class AviatorLong extends AviatorNumber {
         return AviatorDecimal.valueOf(
             toDecimal(env).multiply(other.toDecimal(env), RuntimeUtils.getMathContext(env)));
       case Long:
-        return AviatorLong.valueOf(this.longValue * other.longValue());
+        return AviatorLong.valueOf(this.longValue / other.longValue());
       default:
         return new AviatorDouble(this.longValue * other.doubleValue());
     }
