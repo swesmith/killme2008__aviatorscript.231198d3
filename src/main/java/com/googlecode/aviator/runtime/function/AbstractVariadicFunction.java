@@ -293,7 +293,7 @@ public abstract class AbstractVariadicFunction extends AviatorObject implements 
       allArgs[18] = arg19;
       allArgs[19] = arg20;
       System.arraycopy(args, 0, allArgs, 20, args.length);
-      return variadicCall(env, allArgs);
+      return null;
     }
   }
 
