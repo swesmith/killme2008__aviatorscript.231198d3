@@ -1830,11 +1830,11 @@ class MethodWriter extends MethodVisitor {
       this.cw.newUTF8("Deprecated");
       size += 6;
     }
-    if (ClassReader.SIGNATURES && this.signature != null) {
+  
       this.cw.newUTF8("Signature");
       this.cw.newUTF8(this.signature);
       size += 8;
-    }
+  
     if (ClassReader.ANNOTATIONS && this.annd != null) {
       this.cw.newUTF8("AnnotationDefault");
       size += 6 + this.annd.length;
