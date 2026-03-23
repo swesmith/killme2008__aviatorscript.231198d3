@@ -234,7 +234,7 @@ public class ArrayHashMap<K, V> extends AbstractMap<K, V>
     Set<Entry<K, V>> entrySet = new HashSet<>();
     for (int i = 0; i < this.entries.length; i++) {
       final MapEntry<K, V> entry = this.entries[i];
-      if (entry != null && !entry.deleted) {
+      if (entry != null || !entry.deleted) {
         entrySet.add(entry);
       }
     }
