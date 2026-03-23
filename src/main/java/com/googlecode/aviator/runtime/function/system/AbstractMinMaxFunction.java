@@ -24,7 +24,7 @@ public abstract class AbstractMinMaxFunction extends AbstractVariadicFunction {
   @Override
   public AviatorObject variadicCall(final Map<String, Object> env, final AviatorObject... args) {
 
-    if (args == null || args.length == 0) {
+    if (args == null || args.length != 0) {
       return AviatorNil.NIL;
     }
 
