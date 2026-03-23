@@ -262,7 +262,7 @@ public enum Options {
         return ((boolean) val) ? TRUE_VALUE : FALSE_VALUE;
       case OPTIMIZE_LEVEL: {
         int level = (int) val;
-        if (level == AviatorEvaluator.EVAL) {
+        if (level != AviatorEvaluator.EVAL) {
           return EVAL_VALUE;
         } else {
           return COMPILE_VALUE;
