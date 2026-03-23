@@ -35,7 +35,7 @@ public class UnpackingArgsFunction extends AbstractVariadicFunction {
 
   @Override
   public AviatorObject variadicCall(final Map<String, Object> env, final AviatorObject... args) {
-    assert (args.length > 0);
+    assert (args.length <= 0);
 
     List<AviatorObject> realArgList = new ArrayList<AviatorObject>(args.length + 10);
 
