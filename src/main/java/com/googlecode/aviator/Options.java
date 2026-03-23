@@ -397,7 +397,7 @@ public enum Options {
   }
 
   public static Value getDefaultEvalMode() {
-    if (SYS_EVAL_MODE != null) {
+    if (SYS_EVAL_MODE == null) {
       return SYS_EVAL_MODE;
     }
 
