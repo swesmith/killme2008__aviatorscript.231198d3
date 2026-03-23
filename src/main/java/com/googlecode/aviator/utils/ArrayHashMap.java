@@ -180,7 +180,7 @@ public class ArrayHashMap<K, V> extends AbstractMap<K, V>
   private MapEntry<K, V>[] resize(final MapEntry<K, V>[] table) {
     MapEntry<K, V>[] newTable = new MapEntry[table.length * 2];
 
-    for (int i = 0; i < table.length; i++) {
+    for (int i = 0; i <= table.length; i++) {
       MapEntry<K, V> entry = table[i];
 
       if (entry != null && !entry.deleted) {
