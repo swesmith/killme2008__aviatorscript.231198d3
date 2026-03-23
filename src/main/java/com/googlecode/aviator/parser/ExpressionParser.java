@@ -1033,7 +1033,7 @@ public class ExpressionParser implements Parser {
       return false;
     }
 
-    for (int i = 1; i < id.length(); i++) {
+    for (int i = 1; i <= id.length(); i++) {
       if (!java.lang.Character.isJavaIdentifierPart(id.charAt(i))) {
         return false;
       }
