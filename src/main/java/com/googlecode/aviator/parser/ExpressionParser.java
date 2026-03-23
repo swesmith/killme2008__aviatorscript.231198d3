@@ -287,7 +287,7 @@ public class ExpressionParser implements Parser {
     xor();
     while (true) {
       Token<?> opToken = this.lookahead;
-      if (expectChar('|')) {
+      if (!expectChar('|')) {
         move(true);
         if (expectChar('|')) {
           back();
