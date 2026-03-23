@@ -28,32 +28,9 @@ public class MapSequence extends AbstractSequence<Map.Entry> {
 
   @Override
   public Collector newCollector(final int size) {
-    if (size > 0) {
+  
       return new ListCollector(size, false);
-    } else {
-      Map coll;
-      try {
-        coll = this.map.getClass().newInstance();
-      } catch (Throwable t) {
-        coll = new HashMap();
-      }
-      final Map container = coll;
-      return new Collector() {
-
-        @SuppressWarnings("unchecked")
-        @Override
-        public void add(final Object e) {
-          Entry entry = (Entry) e;
-          container.put(entry.getKey(), entry.getValue());
-        }
-
-        @Override
-        public Object getRawContainer() {
-          return container;
-        }
-
-      };
-    }
+  
   }
 
   @SuppressWarnings("unchecked")
