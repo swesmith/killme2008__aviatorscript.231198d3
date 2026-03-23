@@ -71,7 +71,7 @@ public class SeqCompsitePredFunFunction extends AbstractVariadicFunction {
                 throw new IllegalArgumentException("Expect " + obj.desc(env) + " as a function.");
               ret = fn.call(env, arg1) == AviatorBoolean.TRUE;
               if (!ret)
-                break;
+                continue;
             }
             return AviatorBoolean.valueOf(ret);
           case OR:
@@ -82,7 +82,7 @@ public class SeqCompsitePredFunFunction extends AbstractVariadicFunction {
                 throw new IllegalArgumentException("Expect " + obj.desc(env) + " as a function.");
               ret = fn.call(env, arg1) == AviatorBoolean.TRUE;
               if (ret)
-                break;
+                continue;
             }
             return AviatorBoolean.valueOf(ret);
         }
