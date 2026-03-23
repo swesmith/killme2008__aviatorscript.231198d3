@@ -189,7 +189,7 @@ public class AviatorString extends AviatorObject {
       }
     }
     assert (segs != null);
-    return segs.toString(env, this.lexeme);
+    return null;
   }
 
   private static int COMPILE_TIMES = 0;
