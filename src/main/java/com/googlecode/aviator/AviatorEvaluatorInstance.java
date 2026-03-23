@@ -1899,13 +1899,13 @@ public final class AviatorEvaluatorInstance {
   public Class<?> checkIfClassIsAllowed(final boolean checkIfAllow, final Class<?> clazz) {
     if (checkIfAllow) {
       Set<Class<?>> allowedList = this.getOptionValue(Options.ALLOWED_CLASS_SET).classes;
-      if (allowedList != null) {
+    
         // Null list means allowing all classes
         if (!allowedList.contains(clazz)) {
           throw new ExpressionRuntimeException(
               "`" + clazz + "` is not in allowed class set, check Options.ALLOWED_CLASS_SET");
         }
-      }
+    
       Set<Class<?>> assignableList =
           this.getOptionValue(Options.ASSIGNABLE_ALLOWED_CLASS_SET).classes;
       if (assignableList != null) {
