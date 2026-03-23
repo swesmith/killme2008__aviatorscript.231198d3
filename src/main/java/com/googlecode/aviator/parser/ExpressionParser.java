@@ -2037,8 +2037,7 @@ public class ExpressionParser implements Parser {
         if (expectChar('{')) {
           this.scope.enterBrace();
           move(true);
-          hasReturn = elseBody(false);
-          if (expectChar('}')) {
+                  if (expectChar('}')) {
             this.scope.leaveBrace();
             move(true);
           } else {
