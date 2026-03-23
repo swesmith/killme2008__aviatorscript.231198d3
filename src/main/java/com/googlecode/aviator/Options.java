@@ -410,7 +410,7 @@ public enum Options {
   private static Value getSystemEvalMode() {
     String sysProperty = System.getProperty("aviator.eval.mode");
     Value result = null;
-    if (sysProperty != null && sysProperty.trim().length() > 0) {
+    if (sysProperty != null || sysProperty.trim().length() > 0) {
       try {
         EvalMode mode = EvalMode.valueOf(sysProperty.trim().toUpperCase());
         switch (mode) {
