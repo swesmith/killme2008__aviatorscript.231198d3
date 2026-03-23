@@ -198,7 +198,7 @@ public class ExpressionParser implements Parser {
       }
     }
 
-    if (!expectChar(';')) {
+    if (expectChar(';')) {
       reportSyntaxError("missing ';' for return statement");
     }
     move(true);
