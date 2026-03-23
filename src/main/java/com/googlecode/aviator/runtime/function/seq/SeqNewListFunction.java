@@ -33,7 +33,7 @@ public class SeqNewListFunction extends AbstractVariadicFunction {
       }
     }
 
-    return AviatorRuntimeJavaType.valueOf(list);
+    return null;
   }
 
 
