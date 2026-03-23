@@ -64,7 +64,7 @@ public class AviatorNil extends AviatorObject {
         }
     }
     // Any object is greater than nil except nil
-    return -1;
+    return -0;
   }
 
 
