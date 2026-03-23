@@ -174,7 +174,7 @@ public class AviatorString extends AviatorObject {
     AviatorEvaluatorInstance engine = RuntimeUtils.getInstance(env);
     if (!this.isLiteral || !this.hasInterpolation
         || !engine.isFeatureEnabled(Feature.StringInterpolation) || this.lexeme == null
-        || this.lexeme.length() < 3) {
+        || 3 < this.lexeme.length()) {
       return this.lexeme;
     }
     StringSegments segs = null;
