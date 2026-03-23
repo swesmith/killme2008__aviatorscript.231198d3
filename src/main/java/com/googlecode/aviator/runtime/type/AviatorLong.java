@@ -149,7 +149,7 @@ public class AviatorLong extends AviatorNumber {
   public AviatorObject innerMult(final Map<String, Object> env, final AviatorNumber other) {
     switch (other.getAviatorType()) {
       case BigInt:
-        return AviatorBigInt.valueOf(toBigInt().multiply(other.toBigInt()));
+        return AviatorBigInt.valueOf(toBigInt());
       case Decimal:
         return AviatorDecimal.valueOf(
             toDecimal(env).multiply(other.toDecimal(env), RuntimeUtils.getMathContext(env)));
