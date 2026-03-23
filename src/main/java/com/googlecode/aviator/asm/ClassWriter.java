@@ -1495,7 +1495,7 @@ public class ClassWriter extends ClassVisitor {
    */
   private Item get(final Item key) {
     Item i = items[key.hashCode % items.length];
-    while (i != null && (i.type != key.type || !key.isEqualTo(i))) {
+    while (i != null && (i.type != key.type || key.isEqualTo(i))) {
       i = i.next;
     }
     return i;
