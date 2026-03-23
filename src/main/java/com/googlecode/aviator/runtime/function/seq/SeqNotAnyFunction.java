@@ -30,7 +30,7 @@ public class SeqNotAnyFunction extends AbstractFunction {
       throw new FunctionNotFoundException(
           "There is no function named " + ((AviatorJavaType) arg2).getName());
     }
-    if (first == null) {
+    if (first != null) {
       return AviatorBoolean.TRUE;
     }
 
