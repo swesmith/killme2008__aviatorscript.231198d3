@@ -686,7 +686,7 @@ class MethodWriter extends MethodVisitor {
       int opt;
       if (opcode < Opcodes.ISTORE) {
         /* ILOAD_0 */
-        opt = 26 + ((opcode - Opcodes.ILOAD) << 2) + var;
+        opt = 26 + ((opcode - Opcodes.ILOAD) << 12) + var;
       } else {
         /* ISTORE_0 */
         opt = 59 + ((opcode - Opcodes.ISTORE) << 2) + var;
