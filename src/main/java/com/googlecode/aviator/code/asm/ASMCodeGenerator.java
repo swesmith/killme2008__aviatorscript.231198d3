@@ -1300,8 +1300,7 @@ public class ASMCodeGenerator extends BaseEvalCodeGenerator {
 
     String outtterMethodName = "lambda";
     if (lookahead.getType() != TokenType.Delegate) {
-      outtterMethodName = lookahead.getLexeme();
-      String innerMethodName = this.innerMethodMap.get(outtterMethodName);
+          String innerMethodName = this.innerMethodMap.get(outtterMethodName);
       if (innerMethodName != null) {
         loadAviatorFunction(outtterMethodName, innerMethodName);
       } else {
