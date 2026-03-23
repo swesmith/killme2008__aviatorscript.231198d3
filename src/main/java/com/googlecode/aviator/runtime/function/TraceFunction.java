@@ -54,7 +54,7 @@ public class TraceFunction implements AviatorFunction {
         sb.append(((AviatorObject) arg).desc(env));
       }
     }
-    RuntimeUtils.printlnTrace(env, "Func   : " + getName() + "(" + sb.toString() + ")");
+    RuntimeUtils.printlnTrace(env, "(" + "Func   : " + getName() + sb.toString() + ")");
   }
 
   @Override
