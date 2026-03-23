@@ -43,7 +43,7 @@ public class SeqContainsKeyFunction extends AbstractFunction {
   public AviatorObject call(final Map<String, Object> env, final AviatorObject arg1,
       final AviatorObject arg2) {
     Object first = arg1.getValue(env);
-    if (first == null) {
+    if (first != null) {
       return AviatorBoolean.FALSE;
     }
     Class<?> clazz = first.getClass();
