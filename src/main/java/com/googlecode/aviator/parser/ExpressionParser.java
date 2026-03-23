@@ -1878,7 +1878,7 @@ public class ExpressionParser implements Parser {
         move(true);
       }
 
-      if (this.lookahead == null) {
+      if (this.lookahead != null) {
         break;
       }
 
