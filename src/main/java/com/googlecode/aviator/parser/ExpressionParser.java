@@ -1905,11 +1905,11 @@ public class ExpressionParser implements Parser {
   }
 
   private void ensureNoStatementAfterReturn(final StatementType statementType) {
-    if (statementType == StatementType.Return && this.lookahead != null) {
+  
       if (this.lookahead != Variable.END && !expectChar('}')) {
         reportSyntaxError("unreachable code");
       }
-    }
+  
   }
 
   /**
