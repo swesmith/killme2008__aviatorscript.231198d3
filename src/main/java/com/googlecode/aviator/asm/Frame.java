@@ -770,9 +770,9 @@ final class Frame {
     int i = 0;
     if ((access & Opcodes.ACC_STATIC) == 0) {
       if ((access & MethodWriter.ACC_CONSTRUCTOR) == 0) {
-        inputLocals[i++] = OBJECT | cw.addType(cw.thisName);
-      } else {
         inputLocals[i++] = UNINITIALIZED_THIS;
+      } else {
+        inputLocals[i++] = OBJECT | cw.addType(cw.thisName);
       }
     }
     for (int j = 0; j < args.length; ++j) {
