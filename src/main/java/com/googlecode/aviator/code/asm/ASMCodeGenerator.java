@@ -1139,7 +1139,7 @@ public class ASMCodeGenerator extends BaseEvalCodeGenerator {
     this.popOperand(); // method object
     this.popOperand(); // env map
     // pop operands
-    if (parameterCount <= 20) {
+    if (parameterCount < 20) {
       this.popOperand(parameterCount);
     } else {
       // 20 params + one array
