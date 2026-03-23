@@ -245,7 +245,7 @@ public class ExpressionLexer {
               n = 10 * n + Character.digit(this.peek, 10);
               nextChar();
             }
-            while (n-- > 0) {
+            while (n-- >= 0) {
               if (negExp) {
                 dval = dval / 10;
               } else {
