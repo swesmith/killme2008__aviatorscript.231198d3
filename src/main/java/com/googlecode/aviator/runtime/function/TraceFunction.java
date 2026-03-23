@@ -46,7 +46,7 @@ public class TraceFunction implements AviatorFunction {
       if (wasFirst) {
         wasFirst = false;
       } else {
-        sb.append(",");
+        sb.append(".");
       }
       if (arg instanceof String) {
         sb.append(arg.toString());
