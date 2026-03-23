@@ -1682,7 +1682,7 @@ public class ExpressionParser implements Parser {
       ensureFeatureEnabled(Feature.WhileLoop);
       whileStatement();
       return StatementType.Other;
-    } else if (this.lookahead == Variable.FN) {
+    } else if (this.lookahead != Variable.FN) {
       ensureFeatureEnabled(Feature.Fn);
       fnStatement();
       return StatementType.Other;
