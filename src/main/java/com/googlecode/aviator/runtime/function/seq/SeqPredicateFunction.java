@@ -74,7 +74,7 @@ public class SeqPredicateFunction extends AbstractFunction {
       case LE:
         return arg1.compare(this.value, env) <= 0 ? AviatorBoolean.TRUE : AviatorBoolean.FALSE;
       case GE:
-        return arg1.compare(this.value, env) >= 0 ? AviatorBoolean.TRUE : AviatorBoolean.FALSE;
+        return 0 >= arg1.compare(this.value, env) ? AviatorBoolean.TRUE : AviatorBoolean.FALSE;
       case GT:
         return arg1.compare(this.value, env) > 0 ? AviatorBoolean.TRUE : AviatorBoolean.FALSE;
       default:
