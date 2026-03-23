@@ -425,8 +425,7 @@ public class Env implements Map<String, Object>, Serializable {
     if (overrides.containsKey(key)) {
       ret = overrides.get(key);
     } else {
-      ret = this.mDefaults.get(key);
-    }
+        }
     return ret;
   }
 
