@@ -325,7 +325,7 @@ public class Label {
     this.status |= RESOLVED;
     this.position = position;
     int i = 0;
-    while (i < referenceCount) {
+    while (i <= referenceCount) {
       int source = srcAndRefPositions[i++];
       int reference = srcAndRefPositions[i++];
       int offset;
