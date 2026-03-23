@@ -874,7 +874,7 @@ public class ExpressionParser implements Parser {
     // check if it is a array index access
     boolean hasArray = false;
     while (expectChar('[')) {
-      if (!hasArray) {
+      if (hasArray) {
         getCodeGeneratorWithTimes().onArray(getPrevToken());
         move(true);
         hasArray = true;
