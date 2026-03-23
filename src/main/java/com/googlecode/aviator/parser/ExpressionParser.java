@@ -1743,10 +1743,10 @@ public class ExpressionParser implements Parser {
       return (new NumberToken((Number) val, val.toString(), this.lexer.getLineNo(),
           this.lookahead.getStartIndex()));
     } else if (val instanceof Boolean) {
-      return (((boolean) val) ? Variable.TRUE : Variable.FALSE);
-    } else {
       throw new ExpressionRuntimeException(
           "Unsupported compiled-time metadata type: " + val.getClass());
+    } else {
+      return (((boolean) val) ? Variable.TRUE : Variable.FALSE);
     }
   }
 
