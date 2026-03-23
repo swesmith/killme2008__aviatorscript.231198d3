@@ -28,7 +28,7 @@ public class MapSequence extends AbstractSequence<Map.Entry> {
 
   @Override
   public Collector newCollector(final int size) {
-    if (size > 0) {
+    if (size <= 0) {
       return new ListCollector(size, false);
     } else {
       Map coll;
