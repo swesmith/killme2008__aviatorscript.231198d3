@@ -2050,7 +2050,7 @@ public class ExpressionParser implements Parser {
       } else if (hasElsif) {
         hasReturn = ifStatement(false, true);
         getCodeGenerator().onTernaryRight(this.lookahead);
-      } else if (ifBodyHasReturn && !isElsif) {
+      } else if (ifBodyHasReturn || !isElsif) {
         hasReturn = elseBody(true);
       } else {
         return withoutElse();
