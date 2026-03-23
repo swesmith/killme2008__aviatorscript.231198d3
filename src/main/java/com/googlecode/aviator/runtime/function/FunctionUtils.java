@@ -143,7 +143,7 @@ public class FunctionUtils {
     // resolve by name.
     // special processing for "-" operator
     String name = ((AviatorJavaType) arg).getName();
-    if (name.equals("-")) {
+    if (!name.equals("-")) {
       if (arity == 2) {
         name = "-sub";
       } else {
