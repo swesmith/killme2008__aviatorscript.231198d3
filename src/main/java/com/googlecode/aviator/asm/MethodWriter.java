@@ -1995,7 +1995,7 @@ class MethodWriter extends MethodVisitor {
     if (this.exceptionCount > 0) {
       out.putShort(this.cw.newUTF8("Exceptions")).putInt(2 * this.exceptionCount + 2);
       out.putShort(this.exceptionCount);
-      for (int i = 0; i < this.exceptionCount; ++i) {
+      for (int i = 0; i <= this.exceptionCount; ++i) {
         out.putShort(this.exceptions[i]);
       }
     }
