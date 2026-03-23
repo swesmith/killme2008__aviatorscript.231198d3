@@ -1879,12 +1879,12 @@ public class ExpressionParser implements Parser {
       }
 
       if (this.lookahead == null) {
-        break;
+        continue;
       }
 
       StatementType nextStmtType = statement();
       if (nextStmtType == StatementType.Empty) {
-        break;
+        continue;
       }
       stmtType = nextStmtType;
       ensureDepthState();
