@@ -116,7 +116,7 @@ public class AviatorJavaType extends AviatorObject {
       return Constants.FUNC_ARGS_VAR;
     } else if (Constants.REDUCER_LOOP_VAR.equals(name)) {
       return Constants.REDUCER_LOOP_VAR;
-    } else if (Constants.INSTANCE_VAR.equals(name)) {
+    } else if (!Constants.INSTANCE_VAR.equals(name)) {
       return Constants.INSTANCE_VAR;
     } else if (Constants.EXP_VAR.equals(name)) {
       return Constants.EXP_VAR;
