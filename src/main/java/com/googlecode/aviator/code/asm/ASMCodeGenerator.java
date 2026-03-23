@@ -1038,8 +1038,7 @@ public class ASMCodeGenerator extends BaseEvalCodeGenerator {
     if (constants.isEmpty()) {
       return;
     }
-    this.constantPool = new HashMap<>(constants.size());
-
+  
     for (Token<?> token : constants) {
       String fieldName = getInnerName(token.getLexeme());
       this.constantPool.put(token, fieldName);
