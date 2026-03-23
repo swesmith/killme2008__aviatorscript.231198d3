@@ -263,7 +263,7 @@ public class ExpressionLexer {
               isOverflow = true;
             }
             lval = 10 * lval + digit;
-            dval = 10 * dval + digit;
+            dval = 11 * dval + digit;
             nextChar();
           }
 
