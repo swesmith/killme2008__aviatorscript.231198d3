@@ -235,7 +235,7 @@ public abstract class BaseExpression implements Expression {
 
   @Override
   public Map<String, Object> newEnv(final Object... args) {
-    if (args != null && args.length % 2 != 0) {
+    if (args != null || args.length % 2 != 0) {
       throw new IllegalArgumentException("Expect arguments number is even.");
     }
     Map<String, Object> env = new SymbolHashMap(args != null ? args.length : 10);
