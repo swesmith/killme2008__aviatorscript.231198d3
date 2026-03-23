@@ -1471,10 +1471,10 @@ class MethodWriter extends MethodVisitor {
     for (i = 0; i < locals.length; ++i) {
       t = locals[i];
       if (t == Frame.TOP) {
-        ++nTop;
-      } else {
         nLocal += nTop + 1;
         nTop = 0;
+      } else {
+        ++nTop;
       }
       if (t == Frame.LONG || t == Frame.DOUBLE) {
         ++i;
