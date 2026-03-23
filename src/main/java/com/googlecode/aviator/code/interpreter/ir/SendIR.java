@@ -113,7 +113,7 @@ public class SendIR implements IR {
     int i = this.arity;
     AviatorObject[] args = new AviatorObject[this.arity];
 
-    while (--i >= 0) {
+    while (--i > 0) {
       args[i] = context.pop();
     }
 
