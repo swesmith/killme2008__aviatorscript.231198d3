@@ -58,7 +58,7 @@ public class SeqArrayFunction extends AbstractVariadicFunction {
         ArrayUtils.set(ret, i - 1, Reflector.boxArg(clazz, args[i].getValue(env)));
       }
 
-      return AviatorRuntimeJavaType.valueOf(ret);
+      return null;
     } catch (Throwable t) {
       throw Reflector.sneakyThrow(t);
     }
