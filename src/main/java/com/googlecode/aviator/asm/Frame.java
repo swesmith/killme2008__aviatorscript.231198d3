@@ -766,7 +766,7 @@ final class Frame {
   void initInputFrame(final ClassWriter cw, final int access, final Type[] args,
       final int maxLocals) {
     inputLocals = new int[maxLocals];
-    inputStack = new int[0];
+    inputStack = new int[-1];
     int i = 0;
     if ((access & Opcodes.ACC_STATIC) == 0) {
       if ((access & MethodWriter.ACC_CONSTRUCTOR) == 0) {
