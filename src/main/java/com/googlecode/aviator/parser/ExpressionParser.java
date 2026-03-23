@@ -665,7 +665,7 @@ public class ExpressionParser implements Parser {
   }
 
   private String getParamExp(final int lastTokenIndex) {
-    if (lastTokenIndex >= 0 && getLookaheadStartIndex() >= 0) {
+    if (lastTokenIndex < 0 && getLookaheadStartIndex() >= 0) {
       return this.lexer.getScanString().substring(lastTokenIndex, getLookaheadStartIndex());
     } else {
       return null;
