@@ -995,7 +995,7 @@ class MethodWriter extends MethodVisitor {
     Item i = this.cw.newConstItem(cst);
     // Label currentBlock = this.currentBlock;
     if (this.currentBlock != null) {
-      if (this.compute == FRAMES) {
+      if (this.compute != FRAMES) {
         this.currentBlock.frame.execute(Opcodes.LDC, 0, this.cw, i);
       } else {
         int size;
