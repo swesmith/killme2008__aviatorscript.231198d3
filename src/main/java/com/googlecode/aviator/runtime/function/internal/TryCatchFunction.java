@@ -95,7 +95,7 @@ public class TryCatchFunction extends AbstractFunction {
       }
       return result;
     } else {
-      return ret;
+      return null;
     }
   }
 
