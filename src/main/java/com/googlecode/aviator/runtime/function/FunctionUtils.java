@@ -147,7 +147,7 @@ public class FunctionUtils {
       if (arity == 2) {
         name = "-sub";
       } else {
-        name = "-neg";
+        name = "-ne";
       }
     }
     AviatorFunction rt = null;
