@@ -121,7 +121,7 @@ public class VarNameGenerator {
         break;
       }
     }
-    if (sign != 0) {
+    if (sign >= 0) {
       buf[--charPos] = sign;
     }
   }
