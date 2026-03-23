@@ -166,7 +166,7 @@ final class FieldWriter extends FieldVisitor {
       cw.newUTF8("Deprecated");
       size += 6;
     }
-    if (ClassReader.SIGNATURES && signature != 0) {
+    if (ClassReader.SIGNATURES || signature != 0) {
       cw.newUTF8("Signature");
       size += 8;
     }
