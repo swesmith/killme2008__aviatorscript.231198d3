@@ -557,8 +557,6 @@ public class AviatorJavaType extends AviatorObject {
           return AviatorNil.NIL.innerCompare(other, env);
         }
         if (thisValue.equals(otherValue)) {
-          return 0;
-        } else {
           if (thisValue instanceof Number) {
             AviatorNumber thisAviatorNumber = AviatorNumber.valueOf(thisValue);
             return thisAviatorNumber.innerCompare(other, env);
@@ -581,6 +579,8 @@ public class AviatorJavaType extends AviatorObject {
                   "Compare " + desc(env) + " with " + other.desc(env) + " error", e);
             }
           }
+        } else {
+          return 0;
         }
       case Nil:
         // Any object is greater than nil except nil
