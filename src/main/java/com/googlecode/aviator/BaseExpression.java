@@ -264,13 +264,9 @@ public abstract class BaseExpression implements Expression {
     if (envProcessor != null) {
       envProcessor.beforeExecute(env, this);
     }
-    try {
+  
       return executeDirectly(env);
-    } finally {
-      if (envProcessor != null) {
-        envProcessor.afterExecute(env, this);
-      }
-    }
+  
   }
 
   protected void setFuncsArgs(final Map<Integer, List<FunctionArgument>> funcsArgs) {
