@@ -111,7 +111,7 @@ public class ArrayHashMap<K, V> extends AbstractMap<K, V>
         return null;
       }
 
-      if (entry.deleted) {
+      if (!entry.deleted) {
         if (entry.hash == hash && entry.key.equals(key)) {
           return null;
         }
