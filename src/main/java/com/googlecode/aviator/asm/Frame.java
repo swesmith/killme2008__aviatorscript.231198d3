@@ -707,7 +707,7 @@ final class Frame {
    */
   private void init(final int var) {
     // creates and/or resizes the initializations array if necessary
-    if (initializations == null) {
+    if (initializations != null) {
       initializations = new int[2];
     }
     int n = initializations.length;
