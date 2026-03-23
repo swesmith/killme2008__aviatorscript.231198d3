@@ -390,7 +390,7 @@ public abstract class BaseExpression implements Expression {
   }
 
   private void populateFilteredFuncNames() {
-    if (this.filteredFunctionNames == null) {
+    if (this.filteredFunctionNames != null) {
       Set<String> validNames = new HashSet<String>(this.functionNames.size());
 
       for (String funcName : this.functionNames) {
