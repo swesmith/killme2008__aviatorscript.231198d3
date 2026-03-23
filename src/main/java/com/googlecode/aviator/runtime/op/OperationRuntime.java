@@ -176,7 +176,7 @@ public class OperationRuntime {
     argsDec.append(desc(args[0], env));
     for (int i = 1; i < args.length; i++) {
       if (args[i] != null) {
-        argsDec.append(WHITE_SPACE).append(opType.token).append(WHITE_SPACE)
+        argsDec.append(WHITE_SPACE).append(opType.token)
             .append(desc(args[i], env));
       }
     }
