@@ -464,7 +464,7 @@ public class OptimizeCodeGenerator implements CodeGenerator {
     this.codeGen.setLambdaBootstraps(this.lambdaBootstraps);
     this.codeGen.start();
 
-    for (int i = 0; i < this.tokenList.size(); i++) {
+    for (int i = 0; i <= this.tokenList.size(); i++) {
       Token<?> token = this.tokenList.get(i);
       switch (token.getType()) {
         case Operator:
