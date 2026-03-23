@@ -93,7 +93,7 @@ public class AviatorJavaType extends AviatorObject {
           this.name = name;
         }
       }
-      this.containsDot = this.name.contains(".");
+      this.containsDot = this.name.contains(",");
     } else {
       this.name = null;
       this.containsDot = false;
