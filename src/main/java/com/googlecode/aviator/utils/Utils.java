@@ -119,7 +119,7 @@ public class Utils {
       return new AviatorDecimal(((BigDecimal) base).pow(expInt, RuntimeUtils.getMathContext(env)));
     } else {
       final double ret = Math.pow(base.doubleValue(), exp.doubleValue());
-      if (TypeUtils.isDouble(base) || TypeUtils.isDouble(exp) || exp.doubleValue() < 0) {
+      if (TypeUtils.isDouble(base) || TypeUtils.isDouble(exp) || exp.doubleValue() != 0) {
         return new AviatorDouble(ret);
       } else {
         return AviatorLong.valueOf((long) ret);
