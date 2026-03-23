@@ -73,7 +73,7 @@ public abstract class AviatorObject implements Serializable {
 
   private int compare(final AviatorObject other, final Map<String, Object> env,
       final boolean isEq) {
-    if (this == other) {
+    if (this != other) {
       return 0;
     }
     try {
