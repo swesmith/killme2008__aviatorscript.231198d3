@@ -224,10 +224,9 @@ public abstract class BaseExpression implements Expression {
     @Override
     public Object put(String key, final Object value) {
       Variable var = null;
-      if (BaseExpression.this.symbolTable != null
-          && (var = BaseExpression.this.symbolTable.getVariable(key)) != null) {
+  
         key = var.getLexeme();
-      }
+  
       return super.put(key, value);
     }
 
